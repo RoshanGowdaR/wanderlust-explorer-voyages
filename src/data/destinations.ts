@@ -42,6 +42,64 @@ import antarcticagallery2 from "@/assets/destinations/antarctica-gallery-2.jpg";
 import antarcticagallery3 from "@/assets/destinations/antarctica-gallery-3.jpg";
 import antarcticagallery4 from "@/assets/destinations/antarctica-gallery-4.jpg";
 
+// Karnataka destinations gallery images
+import mysorepalacegallery1 from "@/assets/destinations/mysore-palace-gallery-1.jpg";
+import mysorepalacegallery2 from "@/assets/destinations/mysore-palace-gallery-2.jpg";
+import mysorepalacegallery3 from "@/assets/destinations/mysore-palace-gallery-3.jpg";
+import mysorepalacegallery4 from "@/assets/destinations/mysore-palace-gallery-4.jpg";
+import hampigallery1 from "@/assets/destinations/hampi-gallery-1.jpg";
+import hampigallery2 from "@/assets/destinations/hampi-gallery-2.jpg";
+import hampigallery3 from "@/assets/destinations/hampi-gallery-3.jpg";
+import hampigallery4 from "@/assets/destinations/hampi-gallery-4.jpg";
+import coorggallery1 from "@/assets/destinations/coorg-gallery-1.jpg";
+import coorggallery2 from "@/assets/destinations/coorg-gallery-2.jpg";
+import coorggallery3 from "@/assets/destinations/coorg-gallery-3.jpg";
+import coorggallery4 from "@/assets/destinations/coorg-gallery-4.jpg";
+import chikmagalurgallery1 from "@/assets/destinations/chikmagalur-gallery-1.jpg";
+import chikmagalurgallery2 from "@/assets/destinations/chikmagalur-gallery-2.jpg";
+import chikmagalurgallery3 from "@/assets/destinations/chikmagalur-gallery-3.jpg";
+import chikmagalurgallery4 from "@/assets/destinations/chikmagalur-gallery-4.jpg";
+import gokarnagallery1 from "@/assets/destinations/gokarna-gallery-1.jpg";
+import gokarnagallery2 from "@/assets/destinations/gokarna-gallery-2.jpg";
+import gokarnagallery3 from "@/assets/destinations/gokarna-gallery-3.jpg";
+import gokarnagallery4 from "@/assets/destinations/gokarna-gallery-4.jpg";
+
+// World destinations gallery images
+import parisgallery1 from "@/assets/destinations/paris-gallery-1.jpg";
+import parisgallery2 from "@/assets/destinations/paris-gallery-2.jpg";
+import parisgallery3 from "@/assets/destinations/paris-gallery-3.jpg";
+import parisgallery4 from "@/assets/destinations/paris-gallery-4.jpg";
+import sydneygallery1 from "@/assets/destinations/sydney-gallery-1.jpg";
+import sydneygallery2 from "@/assets/destinations/sydney-gallery-2.jpg";
+import sydneygallery3 from "@/assets/destinations/sydney-gallery-3.jpg";
+import sydneygallery4 from "@/assets/destinations/sydney-gallery-4.jpg";
+
+// Indian hill stations gallery images
+import gulmarggallery1 from "@/assets/destinations/gulmarg-gallery-1.jpg";
+import gulmarggallery2 from "@/assets/destinations/gulmarg-gallery-2.jpg";
+import gulmarggallery3 from "@/assets/destinations/gulmarg-gallery-3.jpg";
+import gulmarggallery4 from "@/assets/destinations/gulmarg-gallery-4.jpg";
+import munnargallery1 from "@/assets/destinations/munnar-gallery-1.jpg";
+import munnargallery2 from "@/assets/destinations/munnar-gallery-2.jpg";
+import munnargallery3 from "@/assets/destinations/munnar-gallery-3.jpg";
+import munnargallery4 from "@/assets/destinations/munnar-gallery-4.jpg";
+import gangtokgallery1 from "@/assets/destinations/gangtok-gallery-1.jpg";
+import gangtokgallery2 from "@/assets/destinations/gangtok-gallery-2.jpg";
+import gangtokgallery3 from "@/assets/destinations/gangtok-gallery-3.jpg";
+import gangtokgallery4 from "@/assets/destinations/gangtok-gallery-4.jpg";
+import manaligallery1 from "@/assets/destinations/manali-gallery-1.jpg";
+import manaligallery2 from "@/assets/destinations/manali-gallery-2.jpg";
+import manaligallery3 from "@/assets/destinations/manali-gallery-3.jpg";
+import manaligallery4 from "@/assets/destinations/manali-gallery-4.jpg";
+import srinagargallery1 from "@/assets/destinations/srinagar-gallery-1.jpg";
+import srinagargallery2 from "@/assets/destinations/srinagar-gallery-2.jpg";
+import srinagargallery3 from "@/assets/destinations/srinagar-gallery-3.jpg";
+import srinagargallery4 from "@/assets/destinations/srinagar-gallery-4.jpg";
+import shillonggallery1 from "@/assets/destinations/shillong-gallery-1.jpg";
+import shillonggallery2 from "@/assets/destinations/shillong-gallery-2.jpg";
+import shillonggallery3 from "@/assets/destinations/shillong-gallery-3.jpg";
+import shillonggallery4 from "@/assets/destinations/shillong-gallery-4.jpg";
+
 export interface Destination {
   id: string;
   name: string;
@@ -579,7 +637,7 @@ export const destinations: Destination[] = [
     price: "From $800",
     rating: 4.6,
     reviews: 8945,
-    images: ["https://images.unsplash.com/photo-1582719471384-894fbb16e074", "https://images.unsplash.com/photo-1544550285-f813152fb2fd", "https://images.unsplash.com/photo-1518877593221-1f28583780b4", "https://images.unsplash.com/photo-1441057206919-63d19fac2369"],
+    images: [mysorepalacegallery1, mysorepalacegallery2, mysorepalacegallery3, mysorepalacegallery4],
     history: "Mysore Palace is the official residence of the Wadiyar dynasty and the seat of the Kingdom of Mysore. The current palace was constructed between 1912-1932 after the old palace was destroyed by fire.",
     activities: ["Palace tours", "Cultural shows", "Photography", "Local markets", "Traditional crafts"],
     climate: "Tropical savanna climate with moderate temperatures",
@@ -599,7 +657,7 @@ export const destinations: Destination[] = [
     price: "From $900",
     rating: 4.7,
     reviews: 12456,
-    images: ["https://images.unsplash.com/photo-1582562124811-c09040d0a901", "https://images.unsplash.com/photo-1586500036706-41963de00b22", "https://images.unsplash.com/photo-1609137144088-02b7fd86ce8c"],
+    images: [hampigallery1, hampigallery2, hampigallery3, hampigallery4],
     history: "Hampi was the capital of the Vijayanagar Empire from 1336 to 1565 AD, one of the largest and most powerful South Indian kingdoms.",
     activities: ["Archaeological exploration", "Temple visits", "Boulder climbing", "Coracle rides", "Photography"],
     climate: "Semi-arid climate with hot summers",
@@ -619,7 +677,7 @@ export const destinations: Destination[] = [
     price: "From $700",
     rating: 4.5,
     reviews: 9876,
-    images: ["https://images.unsplash.com/photo-1596415490885-8905ad06b6dc", "https://images.unsplash.com/photo-1609654142683-cdd0d264b0c6"],
+    images: [coorggallery1, coorggallery2, coorggallery3, coorggallery4],
     history: "Coorg has been a major coffee growing region since the British colonial period, maintaining its plantation culture.",
     activities: ["Coffee plantation tours", "Trekking", "Wildlife spotting", "River rafting", "Spice garden visits"],
     climate: "Pleasant tropical highland climate",
@@ -639,7 +697,7 @@ export const destinations: Destination[] = [
     price: "From $750",
     rating: 4.4,
     reviews: 7821,
-    images: ["https://images.unsplash.com/photo-1595815771614-ade9d652a65d", "https://images.unsplash.com/photo-1596415490885-8905ad06b6dc"],
+    images: [chikmagalurgallery1, chikmagalurgallery2, chikmagalurgallery3, chikmagalurgallery4],
     history: "Chikmagalur is considered the birthplace of coffee in India, where Baba Budan first planted coffee seeds in the 17th century.",
     activities: ["Coffee tours", "Peak trekking", "Nature walks", "Photography", "Homestay experiences"],
     climate: "Tropical highland climate with pleasant temperatures",
@@ -659,7 +717,7 @@ export const destinations: Destination[] = [
     price: "From $600",
     rating: 4.3,
     reviews: 6754,
-    images: ["https://images.unsplash.com/photo-1506905925346-21bda4d32df4", "https://images.unsplash.com/photo-1559827260-dc66d52bef19"],
+    images: [gokarnagallery1, gokarnagallery2, gokarnagallery3, gokarnagallery4],
     history: "Gokarna is an ancient pilgrimage town mentioned in Hindu scriptures, known for the Mahabaleshwar Temple dedicated to Lord Shiva.",
     activities: ["Beach relaxation", "Temple visits", "Trekking", "Water sports", "Yoga retreats"],
     climate: "Tropical coastal climate with monsoons",
@@ -680,7 +738,7 @@ export const destinations: Destination[] = [
     price: "From $2,800",
     rating: 4.8,
     reviews: 45672,
-    images: ["https://images.unsplash.com/photo-1502602898536-47ad22581b52", "https://images.unsplash.com/photo-1499856871958-5b9627545d1a"],
+    images: [parisgallery1, parisgallery2, parisgallery3, parisgallery4],
     history: "Paris has been the capital of France for over 1,000 years, evolving from a small island settlement to one of the world's great cultural capitals.",
     activities: ["Museum visits", "City walks", "Seine cruises", "Cafe culture", "Shopping"],
     climate: "Temperate oceanic climate with mild winters and warm summers",
